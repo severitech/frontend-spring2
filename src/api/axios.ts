@@ -2,7 +2,7 @@ import axios from "axios";
 
 // Función helper para construir la URL base correctamente
 const getBaseURL = () => {
-  const apiUrlRaw = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:8000';
+  const apiUrlRaw = process.env.NEXT_PUBLIC_API_URL || 'http://127.0.0.1:8000:8000';
   // Remover slashes finales
   const apiUrl = apiUrlRaw.replace(/\/+$/, '');
   // Si la URL ya contiene '/api' al final, no agregamos otra vez
